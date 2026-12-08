@@ -1,0 +1,9 @@
+# Virtual environment - never upload this (thousands of files)
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Excel's temporary lock files
+~$*

@@ -1,0 +1,4 @@
+pyautogui
+pyperclip
+pygetwindow
+pillow
